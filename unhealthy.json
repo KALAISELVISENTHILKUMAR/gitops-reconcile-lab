@@ -1,0 +1,39 @@
+{
+  "desired": {
+    "api": {
+      "version": "v2",
+      "replicas": 2,
+      "depends_on": [
+        "db"
+      ]
+    },
+    "db": {
+      "version": "v1",
+      "replicas": 1,
+      "depends_on": []
+    }
+  },
+  "current": {
+    "api": {
+      "version": "v1",
+      "replicas": 1,
+      "healthy": true,
+      "managed": true
+    },
+    "retired": {
+      "version": "v1",
+      "replicas": 1,
+      "healthy": true,
+      "managed": true
+    },
+    "shared": {
+      "version": "v1",
+      "replicas": 1,
+      "healthy": true,
+      "managed": false
+    }
+  },
+  "failed_health": [
+    "api"
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+release-demo/
+manual-state.json
+manual-state.json.lock
+health.json
